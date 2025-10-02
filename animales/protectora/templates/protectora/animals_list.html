@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protectora</title>
+  </head>
+  <body>
+    <h1>Animales</h1>
+    {% for animal in animales_mostrar %}
+    <section>
+      <h2>{{ animal.nombre }}</h2>
+      <p>Tipo: {{ animal.tipo }}</p>
+      <p>Cuidador: {{ animal.cuidador }}</p>
+    </section>
+    {% endfor %}
+  </body>
+</html>

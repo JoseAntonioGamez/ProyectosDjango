@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protectora</title>
+  </head>
+  <body>
+    <h1>Protectoras</h1>
+    {% for protectora in protectoras_mostrar %}
+    <section>
+      <h2>{{ protectora.nombre }}</h2>
+      <p>Descripción: {{ protectora.descripción }}</p>
+      <time>Fecha de creación: {{ protectora.fecha_creacion }}</time>
+    </section>
+    {% endfor %}
+  </body>
+</html>

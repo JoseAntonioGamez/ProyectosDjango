@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protectora</title>
+  </head>
+  <body>
+    <h1>Colaboradores</h1>
+    {% for colaborador in colaboradores_mostrar %}
+    <section>
+      <h2>{{ colaborador.nombre }}</h2>
+      <p>Cargo: {{ colaborador.cargo }}</p>
+      <time>Fecha de entrada: {{ colaborador.fecha_entrada_protectora }}</time>
+    </section>
+    {% endfor %}
+  </body>
+</html>
