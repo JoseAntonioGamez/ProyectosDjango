@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concursantes</title>
+  </head>
+  <body>
+    <h1>Concursantes</h1>
+    {% for concursante in concursantes_mostrar %}
+    <section>
+      <h2>{{ concursante.nombre }}</h2>
+      <p>Tipo: {{ concursante.genero }}</p>
+      <p>Usuario para acceder en la academia: {{ concursante.perfil }}</p>
+    </section>
+    {% endfor %}
+  </body>
+</html>

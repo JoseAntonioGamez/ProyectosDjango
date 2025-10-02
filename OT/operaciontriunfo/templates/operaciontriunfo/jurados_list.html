@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jurados</title>
+  </head>
+  <body>
+    <h1>Jurados</h1>
+    {% for jurado in jurados_mostrar %}
+    <section>
+      <h2>{{ jurado.nombre }}</h2>
+      <p>Descripción: {{ jurado.oficio }}</p>
+      <time>Fecha de entrada: {{ jurado.fecha_entrada_concurso }}</time>
+    </section>
+    {% endfor %}
+  </body>
+</html>

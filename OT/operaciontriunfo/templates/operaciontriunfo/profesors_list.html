@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profesores</title>
+  </head>
+  <body>
+    <h1>Profesores</h1>
+    {% for profesor in profesores_mostrar %}
+    <section>
+      <h2>{{ profesor.nombre }}</h2>
+      <p>Descripción: {{ profesor.descripcion_profesor }}</p>
+      <time>Fecha de Inicio: {{ profesor.fecha_inicio }}</time>
+    </section>
+    {% endfor %}
+  </body>
+</html>
